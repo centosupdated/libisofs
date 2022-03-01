@@ -3,12 +3,12 @@
 Summary:        Library to create ISO 9660 disk images
 Name:           libisofs
 Version:        1.5.4
-Release:        3%{?dist}
+Release:        4%{?dist}
 # make_isohybrid_mbr.c is under LGPLv2+, the rest under GPLv2+
 License:        GPLv2+ and LGPLv2+
-URL:            http://libburnia-project.org/
-Source0:        http://files.libburnia-project.org/releases/%{pkgname}-%{version}.tar.gz
-Source1:        http://files.libburnia-project.org/releases/%{pkgname}-%{version}.tar.gz.sig
+URL:            https://libburnia-project.org/
+Source0:        https://files.libburnia-project.org/releases/%{pkgname}-%{version}.tar.gz
+Source1:        https://files.libburnia-project.org/releases/%{pkgname}-%{version}.tar.gz.sig
 Source2:        gpgkey-44BC9FD0D688EB007C4DD029E9CBDFC0ABC0A854.gpg
 Patch0:         libisofs-0.6.16-multilib.patch
 BuildRequires:  gnupg2
@@ -96,6 +96,10 @@ rm -rf $RPM_BUILD_ROOT%{_defaultdocdir}
 %endif
 
 %changelog
+* Fri Feb 11 2022 Jiri Kucera <jkucera@redhat.com> - 1.5.4-4
+- Fix URLs
+  Resolves: #1967489
+
 * Mon Aug 09 2021 Mohan Boddu <mboddu@redhat.com> - 1.5.4-3
 - Rebuilt for IMA sigs, glibc 2.34, aarch64 flags
   Related: rhbz#1991688
